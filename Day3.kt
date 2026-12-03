@@ -29,8 +29,6 @@ fun main() {
         }
     }
 
-    println("count: $count")
-
     println("ans1: $ans1")
 
     var ans2 = ans1
