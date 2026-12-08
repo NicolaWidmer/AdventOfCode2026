@@ -156,10 +156,11 @@ fun main() {
             // x = cord
 
             val cords = words[3].split(",")
+            
+            mat[l][i] = 1
 
             x[l] = cords[0].toInt()
             y[l] = cords[1].toInt()
-            mat[l][i] = 1
             
         }
         else{
